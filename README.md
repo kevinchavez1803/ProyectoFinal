@@ -229,8 +229,6 @@ desarrollo e impacto tecnológico del sistema.
 <!-- COLOCAR AQUI EL ENLACE DEL IFRAME DE CANVA -->
 
 <p align="center">
-<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHdrHWVZxA&#x2F;x3LyG3LimFn6qdCp7Z0pGg&#x2F;view?utm_content=DAHdrHWVZxA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Logica de Programacion</a> de kevinpm_2002
-</div>
 <a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHdrHWVZxA&#x2F;x3LyG3LimFn6qdCp7Z0pGg&#x2F;view?utm_content=DAHdrHWVZxA&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Logica de Programacion</a> de kevinpm_2002">
     <img src="https://img.shields.io/badge/VER_PRESENTACIÓN-CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white">
   </a>
